@@ -1,0 +1,12 @@
+{
+  "name": "gayrillion",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-validated queer-culture party game",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "vercel dev"
+  }
+}
