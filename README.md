@@ -75,3 +75,23 @@ The results screen includes **COPY EMOJI ANSWERS**. It copies a seven-emoji sequ
 - 🫥 0 — no score
 
 The copied text also includes the GAYRILLION name and total score. The X share text includes the same emoji code.
+
+
+## Randomized rounds
+
+The game now draws seven distinct prompts at random from a larger pool each time a new game starts. The current pool contains 40 prompts across the existing seven subject families. Each prompt receives its own question ID so community answer-frequency scoring is tracked per prompt rather than merged across every prompt in a category.
+
+
+## 1,000-question prompt bank
+
+The frontend now includes a 1,000-prompt pool spanning music, drag, film, television, literature, LGBTQ+ history, and internet culture. Each new game shuffles the pool and selects seven distinct prompts. The AI judge validates answers against the actual selected prompt. The pool is curated prompt wording and topic coverage, not 1,000 separately fact-checked answer keys; review and expand it over time based on player feedback.
+
+
+## Daily shared challenge (V5 update)
+
+The seven prompts are selected deterministically from the prompt pool using the Eastern Time calendar date as the seed. Everyone playing on the same Eastern Time date receives the same seven prompts, in the same order. The challenge changes at midnight America/New_York (Eastern Time). The date is included in the game and share text so players can compare the same daily round. No database or API changes are required for daily prompt selection.
+
+
+## Daily challenge reset
+
+The same seven prompts are shown to everyone worldwide for each calendar day in `America/New_York`. The daily key is calculated with the IANA time zone, so the reset happens at midnight Eastern Time and automatically follows EST/EDT daylight-saving changes.
